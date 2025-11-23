@@ -32,10 +32,11 @@ docker compose up --build
 
 ## 📚 Documentación
 
-- [Arquitectura Completa](./docs/ARCHITECTURE.md)
-- [Guía de Docker](./docs/DOCKER_GUIDE.md)
-- [Guía de Desarrollo](./docs/DEVELOPMENT.md)
-- [Implementación de Agentes IA](./docs/AI_AGENTS.md)
+- **[📐 Arquitectura Completa](./docs/ARCHITECTURE.md)** - Documento técnico completo del sistema
+- [🚀 Guía de Inicio Rápido](./GETTING_STARTED.md) - Cómo empezar en 5 minutos
+- Guía de Docker (próximamente)
+- Guía de Desarrollo (próximamente)
+- Implementación de Agentes IA (próximamente)
 
 ## 🛠️ Stack Tecnológico
 
