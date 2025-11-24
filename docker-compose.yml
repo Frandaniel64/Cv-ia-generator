@@ -49,6 +49,7 @@ services:
     environment:
       DATABASE_URL: postgresql://cvforge:cvforge123@postgres:5432/cvforge_dev
       REDIS_URL: redis://redis:6379/0
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-sk-ant-your-key-here}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-sk-your-key-here}
       SECRET_KEY: ${SECRET_KEY:-dev-secret-key-change-in-production}
@@ -109,6 +110,7 @@ services:
     environment:
       DATABASE_URL: postgresql://cvforge:cvforge123@postgres:5432/cvforge_dev
       REDIS_URL: redis://redis:6379/0
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-sk-ant-your-key-here}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-sk-your-key-here}
       PYTHONUNBUFFERED: 1

@@ -17,7 +17,8 @@ class Settings(BaseSettings):
     REDIS_URL: str
     
     # AI Service API Keys
-    ANTHROPIC_API_KEY: str
+    GEMINI_API_KEY: Optional[str] = None
+    ANTHROPIC_API_KEY: Optional[str] = None
     OPENAI_API_KEY: Optional[str] = None
     
     # Authentication & Security
@@ -32,8 +33,8 @@ class Settings(BaseSettings):
     CORS_ORIGINS: str = "http://localhost:3000"
     
     # AI Model Configuration
-    DEFAULT_MODEL: str = "claude-3-5-sonnet-20241022"
-    FALLBACK_MODEL: str = "gpt-4o"
+    DEFAULT_MODEL: str = "gemini-1.5-flash"
+    FALLBACK_MODEL: str = "gemini-1.5-pro"
     MAX_TOKENS: int = 2000
     TEMPERATURE: float = 0.7
     

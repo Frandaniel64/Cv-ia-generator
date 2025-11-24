@@ -11,8 +11,19 @@ from app.schemas.auth import (
     AuthResponse,
     MessageResponse,
 )
+from app.schemas.cv_session import (
+    CVSessionCreateRequest,
+    CVSessionUpdateRequest,
+    ChatMessageRequest,
+    CVSessionResponse,
+    CVSessionListResponse,
+    ChatResponse,
+    ChatMessageResponse,
+    CVDataResponse,
+)
 
 __all__ = [
+    # Auth schemas
     "UserRegisterRequest",
     "UserLoginRequest",
     "RefreshTokenRequest",
@@ -20,4 +31,13 @@ __all__ = [
     "UserResponse",
     "AuthResponse",
     "MessageResponse",
+    # CV Session schemas
+    "CVSessionCreateRequest",
+    "CVSessionUpdateRequest",
+    "ChatMessageRequest",
+    "CVSessionResponse",
+    "CVSessionListResponse",
+    "ChatResponse",
+    "ChatMessageResponse",
+    "CVDataResponse",
 ]
