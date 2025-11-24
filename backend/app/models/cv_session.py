@@ -3,7 +3,7 @@ CVForge CV Session Model
 """
 
 from sqlalchemy import Column, String, Text, DateTime, Enum, ForeignKey
-from sqlalchemy.dialects.postgresql import UUID
+from sqlalchemy.dialects.postgresql import UUID, JSONB
 from sqlalchemy.orm import relationship
 from datetime import datetime
 import uuid
@@ -42,6 +42,13 @@ class CVSession(Base):
         onupdate=datetime.utcnow,
         nullable=False,
     )
+    
+    # CV Data stored as JSON
+    cv_data = Column(JSONB, default=dict, nullable=False)
+    
+    # Chat history stored as JSON array
+    chat_history = Column(JSONB, default=list, nullable=False)
+    
     completed_at = Column(DateTime)
     
     # Relationships

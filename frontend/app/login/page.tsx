@@ -59,8 +59,9 @@ export default function LoginPage() {
                 throw new Error(data.detail || 'Credenciales inválidas')
             }
 
-            // Guardar token en localStorage
-            localStorage.setItem('token', data.access_token)
+            // Guardar tokens y usuario en localStorage
+            localStorage.setItem('access_token', data.tokens.access_token)
+            localStorage.setItem('refresh_token', data.tokens.refresh_token)
             localStorage.setItem('user', JSON.stringify(data.user))
 
             // Redireccionar al dashboard

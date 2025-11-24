@@ -25,9 +25,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Include API routers (will be added later)
-# from app.api.v1 import auth, sessions, chat, export
-# app.include_router(auth.router, prefix="/api/v1/auth", tags=["Authentication"])
+# Include API routers
+from app.api.v1 import auth
+app.include_router(auth.router, prefix="/api/v1/auth", tags=["Authentication"])
+# Additional routers will be added later:
+# from app.api.v1 import sessions, chat, export
 # app.include_router(sessions.router, prefix="/api/v1/sessions", tags=["CV Sessions"])
 # app.include_router(chat.router, prefix="/api/v1", tags=["Chat"])
 # app.include_router(export.router, prefix="/api/v1", tags=["Export"])
