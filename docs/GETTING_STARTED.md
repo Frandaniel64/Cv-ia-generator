@@ -272,7 +272,7 @@ docker compose up -d --build backend
 
 ## 📚 Documentación Adicional
 
-Consulta los archivos en `docs/` para más información:
+Consulta los demás archivos de `docs/` para más información:
 - Arquitectura completa del sistema
 - Guías de desarrollo
 - Implementación de agentes de IA

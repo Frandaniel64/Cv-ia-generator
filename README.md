@@ -2,6 +2,8 @@
 
 Plataforma SaaS que transforma la creación de CVs en una conversación inteligente con IA.
 
+> **Estado:** proyecto en pausa (MVP en desarrollo). Se levanta en local con Docker: backend FastAPI con autenticación, sesiones de CV e integración con Anthropic/OpenAI, y frontend en Next.js.
+
 ## 🚀 Quick Start
 
 ### Prerequisitos
@@ -33,7 +35,8 @@ docker compose up --build
 ## 📚 Documentación
 
 - **[📐 Arquitectura Completa](./docs/ARCHITECTURE.md)** - Documento técnico completo del sistema
-- [🚀 Guía de Inicio Rápido](./GETTING_STARTED.md) - Cómo empezar en 5 minutos
+- [🚀 Guía de Inicio Rápido](./docs/GETTING_STARTED.md) - Cómo empezar en 5 minutos
+- [🔄 Flujo de funcionamiento](./docs/FLUJO_FUNCIONAMIENTO.md) · [💬 Implementación del chat](./docs/CHAT_IMPLEMENTATION.md) · [🛠️ Solución de problemas](./docs/TROUBLESHOOTING.md)
 - Guía de Docker (próximamente)
 - Guía de Desarrollo (próximamente)
 - Implementación de Agentes IA (próximamente)

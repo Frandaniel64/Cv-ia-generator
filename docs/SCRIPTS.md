@@ -218,4 +218,4 @@ docker system prune -a
 
 ---
 
-**¿Necesitas ayuda?** Revisa `GETTING_STARTED.md` o `docs/ARCHITECTURE.md`
+**¿Necesitas ayuda?** Revisa `GETTING_STARTED.md` o `ARCHITECTURE.md`

@@ -134,5 +134,5 @@ taskkill /PID <número> /F
 
 **¿Necesitas más ayuda?**
 - Lee `GETTING_STARTED.md` para guía completa
-- Lee `docs/ARCHITECTURE.md` para entender el sistema
-- Lee `docs/SCRIPTS.md` para comandos útiles
+- Lee `ARCHITECTURE.md` para entender el sistema
+- Lee `SCRIPTS.md` para comandos útiles
